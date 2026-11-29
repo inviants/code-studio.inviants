@@ -6,6 +6,7 @@ import Problems from "./pages/Problems";
 import ProblemWorkspace from "./pages/ProblemWorkspace";
 import Submissions from "./pages/Submissions";
 import Leaderboard from "./pages/Leaderboard";
+import ProgrammingLanguages from "./pages/ProgrammingLanguages";
 
 import CodeStudioProvider from "./CodeStudioProvider";
 
@@ -29,6 +30,13 @@ export function getDSARoutes() {
       <Route path="problems/:slug" element={<ProblemWorkspace />} />
       <Route path="submissions" element={<Submissions />} />
       <Route path="leaderboard" element={<Leaderboard />} />
+
+      {/* Programming Languages */}
+      <Route
+        path="programming-languages"
+        element={<ProgrammingLanguages />}
+      />
+
       <Route path="profile" element={<Profile />} />
 
       <Route path="login" element={<Login />} />

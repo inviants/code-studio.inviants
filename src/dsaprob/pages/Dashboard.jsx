@@ -10,6 +10,7 @@ import ContinueLearning from "../components/dashboard/ContinueLearning";
 import ProblemLibrary from "../components/dashboard/ProblemLibrary";
 import ProgrammingLanguage from "../components/dashboard/ProgrammingLanguage";
 import LanguageStats from "../components/dashboard/LanguageStats";
+import ProgrammingLanguagesCard from "../components/dashboard/ProgrammingLanguagesCard";
 
 const POINTS = {
   easy: 10,
@@ -278,6 +279,12 @@ function Dashboard() {
             {/* <div className="space-y-6 lg:col-span-2">
            <ProgrammingLanguage/>
           </div> */}
+
+
+          
+            <div className="space-y-6 lg:col-span-2">
+          <ProgrammingLanguagesCard/>
+          </div>
          
 
           <div className="space-y-6">
